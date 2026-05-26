@@ -1,0 +1,6 @@
+{
+  "name": "Aldeias Digitais",
+  "description": "Aplicativo para mapeamento, registro e identificação de membros em comunidades indígenas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
